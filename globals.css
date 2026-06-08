@@ -1,0 +1,315 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+  /* ================================================
+     TYPOGRAPHY
+     Block: heading | Element variants via modifier
+     ================================================ */
+
+  .heading--h1 {
+    @apply font-poppins-bold text-h1 text-neutral-primary;
+  }
+
+  .heading--h2 {
+    @apply font-poppins-semibold text-h2 text-neutral-primary;
+  }
+
+  .heading--h3 {
+    @apply font-poppins-semibold text-h3 text-neutral-primary;
+  }
+
+  .heading--h4 {
+    @apply font-poppins-medium text-h4 text-neutral-primary;
+  }
+
+  /* Block: body */
+
+  .body--lg {
+    @apply font-poppins text-body-lg text-neutral-primary;
+  }
+
+  .body--md {
+    @apply font-poppins text-body-md text-neutral-secondary;
+  }
+
+  .body--sm {
+    @apply font-poppins text-body-sm text-neutral-secondary;
+  }
+
+  .body--caption {
+    @apply font-poppins text-caption text-neutral-secondary;
+  }
+
+  /* ================================================
+     SCREEN LAYOUT
+     Block: screen
+     ================================================ */
+
+  .screen {
+    @apply flex-1 bg-neutral-background;
+  }
+
+  .screen__content {
+    @apply flex-1 px-6;
+  }
+
+  .screen__header {
+    @apply px-6 pt-4 pb-2;
+  }
+
+  /* ================================================
+     BUTTONS
+     Block: btn  |  Modifier: --primary, --secondary,
+                              --outline, --ghost,
+                              --success, --danger
+     ================================================ */
+
+  .btn {
+    @apply items-center justify-center rounded-2xl px-6 py-4;
+  }
+
+  .btn__label {
+    @apply font-poppins-semibold text-body-lg;
+  }
+
+  .btn--primary {
+    @apply btn bg-brand-purple;
+  }
+
+  .btn--primary .btn__label {
+    @apply text-white;
+  }
+
+  .btn--secondary {
+    @apply btn bg-white border border-neutral-border;
+  }
+
+  .btn--secondary .btn__label {
+    @apply text-neutral-primary;
+  }
+
+  .btn--outline {
+    @apply btn bg-transparent border-2 border-brand-purple;
+  }
+
+  .btn--outline .btn__label {
+    @apply text-brand-purple;
+  }
+
+  .btn--ghost {
+    @apply btn bg-transparent;
+  }
+
+  .btn--ghost .btn__label {
+    @apply text-neutral-secondary;
+  }
+
+  .btn--success {
+    @apply btn bg-success;
+  }
+
+  .btn--success .btn__label {
+    @apply text-white;
+  }
+
+  .btn--danger {
+    @apply btn bg-error;
+  }
+
+  .btn--danger .btn__label {
+    @apply text-white;
+  }
+
+  /* ================================================
+     CARDS
+     Block: card  |  Modifier: --elevated, --surface,
+                               --bordered
+     ================================================ */
+
+  .card {
+    @apply bg-white rounded-2xl p-4;
+  }
+
+  .card--elevated {
+    @apply card border border-neutral-border;
+  }
+
+  .card--surface {
+    @apply rounded-2xl p-4 bg-neutral-surface;
+  }
+
+  .card--bordered {
+    @apply card border border-neutral-border;
+  }
+
+  .card__title {
+    @apply heading--h3;
+  }
+
+  .card__subtitle {
+    @apply body--md;
+  }
+
+  .card__body {
+    @apply body--md mt-2;
+  }
+
+  /* ================================================
+     BADGES / CHIPS
+     Block: badge  |  Modifier: --success, --warning,
+                                --error, --info, --streak
+     ================================================ */
+
+  .badge {
+    @apply rounded-full px-3 py-1 items-center justify-center;
+  }
+
+  .badge__label {
+    @apply font-poppins-semibold text-caption text-white;
+  }
+
+  .badge--success {
+    @apply badge bg-success;
+  }
+
+  .badge--warning {
+    @apply badge bg-warning;
+  }
+
+  .badge--warning .badge__label {
+    @apply text-neutral-primary;
+  }
+
+  .badge--error {
+    @apply badge bg-error;
+  }
+
+  .badge--info {
+    @apply badge bg-info;
+  }
+
+  .badge--streak {
+    @apply badge bg-streak;
+  }
+
+  .badge--brand {
+    @apply badge bg-brand-purple;
+  }
+
+  /* ================================================
+     INPUTS
+     Block: input  |  Modifier: --focused, --error
+     ================================================ */
+
+  .input {
+    @apply bg-white border border-neutral-border rounded-xl px-4 py-3
+           font-poppins text-body-md text-neutral-primary;
+  }
+
+  .input--focused {
+    @apply border-brand-purple;
+  }
+
+  .input--error {
+    @apply border-error;
+  }
+
+  .input__label {
+    @apply body--sm mb-1;
+  }
+
+  .input__hint {
+    @apply body--caption mt-1 text-neutral-secondary;
+  }
+
+  .input__error-text {
+    @apply body--caption mt-1 text-error;
+  }
+
+  /* ================================================
+     PROGRESS BAR
+     Block: progress  |  Element: __track, __fill
+                      |  Modifier: --primary, --success,
+                                   --streak
+     ================================================ */
+
+  .progress {
+    @apply h-3 bg-neutral-surface rounded-full overflow-hidden;
+  }
+
+  .progress__fill {
+    @apply h-full rounded-full;
+  }
+
+  .progress__fill--primary {
+    @apply progress__fill bg-brand-purple;
+  }
+
+  .progress__fill--success {
+    @apply progress__fill bg-success;
+  }
+
+  .progress__fill--streak {
+    @apply progress__fill bg-streak;
+  }
+
+  /* ================================================
+     DIVIDER
+     Block: divider
+     ================================================ */
+
+  .divider {
+    @apply h-px bg-neutral-border w-full;
+  }
+
+  /* ================================================
+     AVATAR
+     Block: avatar  |  Modifier: --sm, --md, --lg
+     ================================================ */
+
+  .avatar {
+    @apply rounded-full items-center justify-center bg-neutral-surface overflow-hidden;
+  }
+
+  .avatar--sm {
+    @apply avatar w-8 h-8;
+  }
+
+  .avatar--md {
+    @apply avatar w-12 h-12;
+  }
+
+  .avatar--lg {
+    @apply avatar w-16 h-16;
+  }
+
+  /* ================================================
+     XP CHIP  (specific to language learning UX)
+     Block: xp-chip
+     ================================================ */
+
+  .xp-chip {
+    @apply flex-row items-center gap-1 rounded-full px-3 py-1 bg-warning;
+  }
+
+  .xp-chip__label {
+    @apply font-poppins-bold text-caption text-neutral-primary;
+  }
+
+  /* ================================================
+     STREAK CHIP
+     Block: streak-chip
+     ================================================ */
+
+  .streak-chip {
+    @apply flex-row items-center gap-1 rounded-full px-3 py-1 bg-streak;
+  }
+
+  .streak-chip__label {
+    @apply font-poppins-bold text-caption text-white;
+  }
+
+}
